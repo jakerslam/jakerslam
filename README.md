@@ -2,7 +2,10 @@
 
 **Building secure, adaptable AI systems.**
 
-Current main project: InfRing — A complete AI operating system with provable safety, deterministic execution, and human-aligned governance.
+Current main projects: 
+- Quark-LM, An AI model that using concepts and relationships to reason instead of a token transformer.
+- Runium, A web code development platform that uses 4 different views for flexible development.
+- The proxy agent initiative, creating an agent that can represent a user with configurable permisions and separate knowledge layers to stay user aligned.
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--0617--7360-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0002-0617-7360)
 
